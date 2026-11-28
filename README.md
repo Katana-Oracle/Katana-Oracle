@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Krishnendu Manna
 
-<!--
-**Katana-Oracle/Katana-Oracle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year BCA Cybersecurity student at K.R. Mangalam University, building foundational skills in Linux and cybersecurity.
 
-Here are some ideas to get you started:
+## Skills I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Tools and skills |
+|---|---|
+| Operating systems | Linux (Kali) |
+| Scripting | Bash |
+| Version control | Git and GitHub |
+| API tools | `curl` and `jq` |
+| Documentation | Markdown |
+
+## Project
+
+- [DeveloperPortfolio](https://github.com/Katana-Oracle/DeveloperPortfolio) — coursework portfolio with Linux documentation, Bash scripts, API examples, and career planning.
+
+## Current interests
+
+Cybersecurity fundamentals, Linux, and networking.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/krishnendu-manna-194723430/)
